@@ -124,3 +124,8 @@ InitTestScene*.unity*
 /[Ff]inal[Pp]roject_[Bb]ack[Uu]p*/
 
 /[Aa]ssets/[Ss]treamingAssets/*.zip
+
+# Version control and crash leftovers
+*.private.0
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
