@@ -19,22 +19,24 @@ It is a prototype for showing the workflow. It is not a medical device, and it h
 
 | | |
 |---|---|
-| ![Home screen](media/home.jpg)<br>Home: learn the steps or practice a case | ![Twisting the wire at a fork](media/fork.jpg)<br>Lined up with a branch, ready to push |
-| ![Dye flowing after the clot is removed](media/dye_check.jpg)<br>Dye check after the clot is out | ![Result card](media/result.jpg)<br>Result card |
+| ![Home screen](media/home.jpg)<br>Home: learn the steps or practice a case | ![Dye spreading through the vessels](media/dye.jpg)<br>Dye spreading through the vessels |
+| ![Twisting the wire at a fork](media/fork.jpg)<br>Lined up with a branch, ready to push | ![Result card](media/result.jpg)<br>Result card |
 
 You can also grab the model and turn it, slice into the scan with your hand, switch between six scan views, and turn the real room off.
+
+![Slicing the scan by hand and switching views](media/views_loop.gif)
 
 ## v1 and now
 
 v1 was our class project in spring 2026. Ezra rebuilt most of the simulation and the interface in November 2026.
 
-**Main view** (v1 shows the CT view, the new one shows the vessel view)
+**Vessels**
 
-![Main view in v1 and now](media/compare_main.jpg)
+![Vessel view in v1 and now](media/compare_vessels.jpg)
 
-**Organs**
+**All organs**
 
-![Organ view in v1 and now](media/compare_organs.jpg)
+![All organs view in v1 and now](media/compare_organs.jpg)
 
 **X-ray**
 
