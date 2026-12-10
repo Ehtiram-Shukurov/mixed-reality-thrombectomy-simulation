@@ -2,9 +2,9 @@
 
 Mechanical thrombectomy is how doctors remove a clot that causes a stroke, using a wire, a catheter and a stent. This Meta Quest 3 app lets you try the steps on a hologram made from a real CT scan. The vessels you steer through come from the same scan.
 
-[![The app running in a room](media/showcase_loop.gif)](media/showcase.mp4)
+[![The app running in a room](media/showcase_loop.gif)](https://youtu.be/WMqLV6-o-No)
 
-**[Watch the showcase video (2 min)](media/showcase.mp4)**
+**[Watch the showcase video (2 min)](https://youtu.be/WMqLV6-o-No)**
 
 It is a prototype for showing the workflow. It is not a medical device, and it has not been tested in a user study.
 
